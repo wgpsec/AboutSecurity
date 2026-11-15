@@ -199,3 +199,17 @@ AboutSecurity 是 **WgpSec Agentic 生态** 的知识层 — 从结构化安全�
 - https://github.com/HackTricks-wiki/hacktricks
 - https://github.com/HackTricks-wiki/hacktricks-cloud
 - https://github.com/swisskyrepo/InternalAllTheThings
+
+## 语料来源与格式
+
+本仓库属于 **平台语料**，供 context1337 的 `builtin` 数据源使用：
+
+```yaml
+corpus: platform
+origin: platform
+format: markdown
+```
+
+- 公开仓库、平台内置资源和用户自定义上传统一归入“平台语料”。
+- 本仓库的 PoC 使用 Markdown 记录格式，不是 Nuclei YAML。
+- Nuclei 官方模板属于独立的 `nuclei-official` 来源，不与本仓库混算。

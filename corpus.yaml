@@ -1,0 +1,5 @@
+schema_version: 1
+corpus: platform
+origin: platform
+format: markdown
+description: AboutSecurity public corpus bundled with the platform.
